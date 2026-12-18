@@ -1,1 +1,20 @@
-
+[
+  {
+    "title": "2048",
+    "category": "Puzzle",
+    "thumbnail": "https://wikimedia.org",
+    "iframeUrl": "https://play2048.co"
+  },
+  {
+    "title": "Hextris",
+    "category": "Arcade",
+    "thumbnail": "https://hextris.io",
+    "iframeUrl": "https://hextris.io"
+  },
+  {
+    "title": "Astray",
+    "category": "3D Maze",
+    "thumbnail": "https://github.io",
+    "iframeUrl": "https://github.io"
+  }
+]
