@@ -1,1 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
 
+body {
+  background-color: #121212;
+  color: #ffffff;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto 30px auto;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+#searchInput {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background-color: #1e1e1e;
+  color: #fff;
+  width: 260px;
+  font-size: 1rem;
+}
+
+/* Game Grid */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.game-card {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid #2a2a2a;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  border-color: #4f46e5;
+}
+
+.game-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  background-color: #2a2a2a;
+}
+
+.game-info {
+  padding: 12px;
+}
+
+.game-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.game-info span {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* Game Player */
+.hidden {
+  display: none !important;
+}
+
+#playerContainer {
+  max-width: 1000px;
+  margin: 0 auto 40px auto;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #333;
+}
+
+.player-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.player-controls button {
+  padding: 8px 14px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #4f46e5;
+  color: white;
+}
+
+.player-controls button#closeBtn {
+  background-color: #dc2626;
+}
+
+iframe {
+  width: 100%;
+  height: 600px;
+  border: none;
+  border-radius: 8px;
+  background-color: #000;
+}
